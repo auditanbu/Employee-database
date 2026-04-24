@@ -1,0 +1,28 @@
+# Database — mounted as a volume at runtime
+*.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Git
+.git/
+.gitignore
+
+# Environment & secrets
+.env
+.env.*
+
+# Claude session files
+.claude/
+
+# Windows scripts
+*.bat
+
+# One-time import scripts
+import_credentials.py
+
+# Railway config (not needed inside Docker)
+railway.toml

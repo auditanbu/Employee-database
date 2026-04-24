@@ -1,0 +1,8 @@
+employees.db
+*.db
+__pycache__/
+*.pyc
+.env
+.claude/
+*.bat
+import_credentials.py
